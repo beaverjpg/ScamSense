@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0b1220, #111d33, #182744);
+    color: #e8eefc;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+/* Main container */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(24, 39, 68, 0.85);
+    border: 1px solid rgba(151, 177, 220, 0.15);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #a9c5ff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9baecc;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Text input */
+
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 20px;
+    background: #101c30;
+    border: 1px solid #344866;
+    border-radius: 12px;
+    color: #edf3ff;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+    resize: vertical;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea::placeholder {
+    color: #7184a3;
+}
+
+textarea:focus {
+    border-color: #83aaff;
+    box-shadow: 0 0 0 3px rgba(131, 170, 255, 0.12);
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background: linear-gradient(90deg, #557fe8, #829eff);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(85, 127, 232, 0.3);
+}
+
+/* History link */
+
+.history-link {
+    display: block;
+    text-align: center;
+    margin: 25px 0;
+    color: #a9c5ff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.history-link:hover {
+    color: #ffffff;
+}
+
+/* Results card */
+
+.results {
+    background: #101c30;
+    border: 1px solid #344866;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+}
+
+.results h2 {
+    color: #a9c5ff;
+    margin-bottom: 20px;
+}
+
+.results h3 {
+    color: #91b4ff;
+    margin-top: 22px;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.results p {
+    color: #c5d1e5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Disclaimer */
+
+.disclaimer {
+    text-align: center;
+    color: #7184a3;
+    font-size: 12px;
+    margin-top: 35px;
+    line-height: 1.6;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    textarea {
+        height: 150px;
+    }
+}

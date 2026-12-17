@@ -6,5 +6,85 @@
         "detected_categories": [],
         "detected_keywords": [],
         "timestamp": "2026-12-17 15:40:15"
+    },
+    {
+        "message": "URGENT! Congratulations! You are the lucky winner of \u20b925,00,000 in our international lottery. Your bank account has been selected. Verify your account immediately using your OTP and password to claim your guaranteed prize. Failure to respond now will result in your account being blocked.",
+        "score": 26,
+        "risk_level": "HIGH",
+        "detected_categories": [
+            "Phishing",
+            "Banking Scam",
+            "Lottery Scam",
+            "Urgency Tactics",
+            "Financial Scam"
+        ],
+        "detected_keywords": [
+            {
+                "keyword": "password",
+                "category": "Phishing",
+                "weight": 3
+            },
+            {
+                "keyword": "verify",
+                "category": "Phishing",
+                "weight": 2
+            },
+            {
+                "keyword": "bank",
+                "category": "Banking Scam",
+                "weight": 1
+            },
+            {
+                "keyword": "account",
+                "category": "Banking Scam",
+                "weight": 1
+            },
+            {
+                "keyword": "otp",
+                "category": "Banking Scam",
+                "weight": 3
+            },
+            {
+                "keyword": "winner",
+                "category": "Lottery Scam",
+                "weight": 2
+            },
+            {
+                "keyword": "prize",
+                "category": "Lottery Scam",
+                "weight": 2
+            },
+            {
+                "keyword": "lottery",
+                "category": "Lottery Scam",
+                "weight": 2
+            },
+            {
+                "keyword": "claim",
+                "category": "Lottery Scam",
+                "weight": 1
+            },
+            {
+                "keyword": "urgent",
+                "category": "Urgency Tactics",
+                "weight": 2
+            },
+            {
+                "keyword": "immediately",
+                "category": "Urgency Tactics",
+                "weight": 2
+            },
+            {
+                "keyword": "blocked",
+                "category": "Urgency Tactics",
+                "weight": 2
+            },
+            {
+                "keyword": "guaranteed",
+                "category": "Financial Scam",
+                "weight": 3
+            }
+        ],
+        "timestamp": "2026-12-17 15:50:00"
     }
 ]

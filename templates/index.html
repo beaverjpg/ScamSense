@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ScamSense</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ScamSense</h1>
+        <p class="subtitle">Suspicious Message Detection System</p>
+
+        <form method="POST">
+
+            <textarea
+                name="message"
+                placeholder="Paste your suspicious message here..."
+                required>{{ message }}</textarea>
+
+            <button type="submit">Analyse Message</button>
+
+        </form>
+
+        <a href="/history" class="history-link">
+            View Scan History
+        </a>
+
+        {% if result %}
+
+        <div class="results">
+
+            <h2>Detection Results</h2>
+
+            <h3>Risk Level: {{ result.risk_level }}</h3>
+
+            <p>Suspicion Score: {{ result.score }}</p>
+
+            <h3>Detected Keywords</h3>
+
+            {% if result.detected_keywords %}
+
+                {% for item in result.detected_keywords %}
+
+                    <p>
+                        {{ item.keyword }} -
+                        {{ item.category }}
+                    </p>
+
+                {% endfor %}
+
+            {% else %}
+
+                <p>No suspicious keywords detected.</p>
+
+            {% endif %}
+
+            <h3>Detected Categories</h3>
+
+            {% for category in result.detected_categories %}
+
+                <p>{{ category }}</p>
+
+            {% else %}
+
+                <p>No suspicious categories detected.</p>
+
+            {% endfor %}
+
+        </div>
+
+        {% endif %}
+
+        <p class="disclaimer">
+            ScamSense provides rule-based risk indicators.
+            Results are not proof of fraud.
+        </p>
+
+    </div>
+
+</body>
+</html>
