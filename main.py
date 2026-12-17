@@ -1,4 +1,6 @@
+from history import save_scan
 from detector import analyze_message
+
 
 print("========================================")
 print("          WELCOME TO SCAMSENSE")
