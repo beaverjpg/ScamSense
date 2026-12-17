@@ -13,6 +13,8 @@ print("\nAnalysing message...")
 
 result = analyze_message(message)
 
+save_scan(message, result)
+
 print("\n========== DETECTION RESULTS ==========")
 
 if result["detected_keywords"]:
